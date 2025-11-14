@@ -1,0 +1,30 @@
+SR3 Model Summary
+==================================================
+
+Total Parameters: 5,202,435
+Test PSNR: 16.85 dB
+Test SSIM: 0.3712
+
+Configuration:
+  data_dir: /kaggle/input/huge-dataset-of-images-super-resolution/SRGAN New Data/train
+  total_samples: 5000
+  train_ratio: 0.6
+  val_ratio: 0.2
+  test_ratio: 0.2
+  crop_size: 64
+  scale_factor: 4
+  base_channel: 32
+  channel_expansions: [1, 2, 3, 4]
+  emb_expansion: 4
+  resblock_per_down_stage: 2
+  drp_rate: 0.0
+  steps: 2000
+  sample_steps: 100
+  batch_size: 4
+  num_epochs: 50
+  lr: 0.001
+  lr_min: 1e-07
+  num_workers: 2
+  ema_decay: 0.9999
+  val_vis_samples: 4
+  vis_interval: 5
